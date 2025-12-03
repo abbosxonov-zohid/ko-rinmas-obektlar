@@ -1,0 +1,99 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Qizil konturli asosiy konteyner */
+.box-container {
+  width: 800px;
+  height: 700px;
+  border: 5px solid cyan;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px;
+  box-sizing: border-box;
+  justify-content: center;
+  align-content: flex-start;
+  overflow: auto;
+}
+
+/* Har bir obekt */
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: black;
+  border-radius: 0%;
+  transition: all 0.5s ease;
+}
+
+.box:hover {
+  border-radius: 50%;
+}
+
+/* Hover ranglar */
+.box.red:hover {
+   background-color: #ff4d4d; }
+.box.blue:hover {
+   background-color: #4da6ff; }
+.box.green:hover {
+   background-color: #33cc33; }
+.box.yellow:hover { 
+  background-color: #ffff4d; }
+.box.pink:hover {
+   background-color: #ff66cc; }
+.box.orange:hover {
+   background-color: #ff9933; }
+.box.purple:hover { 
+  background-color: #a64dff; }
+.box.teal:hover { 
+  background-color: #00b3b3; }
+.box.cyan:hover {
+   background-color: #00ffff; }
+.box.lime:hover {
+   background-color: #ccff33; }
+.box.magenta:hover {
+   background-color: #ff00ff; }
+.box.brown:hover {
+   background-color: #996633; }
+.box.navy:hover {
+   background-color: #000080; }
+.box.indigo:hover {
+   background-color: #4b0082; }
+.box.coral:hover {
+   background-color: #ff7f50; }
+.box.gold:hover {
+   background-color: #ffd700; }
+.box.tomato:hover {
+   background-color: #ff6347; }
+.box.violet:hover {
+   background-color: #ee82ee; }
+.box.salmon:hover {
+   background-color: #fa8072; }
+.box.khaki:hover {
+   background-color: #f0e68c; }
+.box.olive:hover {
+   background-color: #808000; }
+.box.maroon:hover {
+   background-color: #800000; }
+.box.aqua:hover {
+   background-color: #00ffff; }
+.box.beige:hover {
+   background-color: #f5f5dc; }
+.box.mint:hover  {
+   background-color: #98ff98; }
+.box.azure:hover {
+   background-color: #f0ffff; }
+.box.crimson:hover {
+   background-color: #dc143c; }
+.box.skyblue:hover {
+   background-color: #87ceeb; }
+.box.turquoise:hover {
+   background-color: #40e0d0; }
+.box.orchid:hover {
+   background-color: #da70d6; }
